@@ -24,7 +24,7 @@ fieldTags:
 levelTags:
   - "CCF-B"
   - "Journal"
-image: "/images/papers/c2r-cr.png"
+wordmark: "/images/wordmarks/c2r-cr.png"
 paperUrl: "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-60699-3"
 pdfUrl: "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-60699-3"
 pdfAccess: "subscription"

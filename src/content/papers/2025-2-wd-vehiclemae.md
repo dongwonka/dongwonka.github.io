@@ -26,6 +26,7 @@ levelTags:
   - "CCF-A"
   - "International Conference"
 image: "/images/papers/vehiclemae.jpg"
+wordmark: "/images/wordmarks/vehiclemae.png"
 paperUrl: "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_VehicleMAE_View-asymmetry_Mutual_Learning_for_Vehicle_Re-identification_Pre-training_via_Masked_ICCV_2025_paper.html"
 pdfUrl: "https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_VehicleMAE_View-asymmetry_Mutual_Learning_for_Vehicle_Re-identification_Pre-training_via_Masked_ICCV_2025_paper.pdf"
 bibtexUrl: "/bibtex/vehiclemae.bib"

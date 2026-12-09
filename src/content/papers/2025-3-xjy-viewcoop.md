@@ -27,6 +27,7 @@ levelTags:
   - "CCF-A"
   - "International Conference"
 image: "/images/papers/viewcoop.png"
+wordmark: "/images/wordmarks/viewcoop.png"
 paperUrl: "https://ojs.aaai.org/index.php/AAAI/article/view/32962"
 pdfUrl: "https://ojs.aaai.org/index.php/AAAI/article/download/32962/35117"
 bibtexUrl: "/bibtex/viewcoop.bib"

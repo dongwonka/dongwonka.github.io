@@ -29,6 +29,7 @@ levelTags:
   - "CCF-B"
   - "Journal"
 image: "/images/papers/sam-reid.jpg"
+wordmark: "/images/wordmarks/sam-reid.png"
 paperUrl: "https://link.springer.com/article/10.1007/s41095-024-0424-2"
 pdfUrl: "https://link.springer.com/content/pdf/10.1007/s41095-024-0424-2.pdf"
 bibtexUrl: "/bibtex/sam-reid.bib"

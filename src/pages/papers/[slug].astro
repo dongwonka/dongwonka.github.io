@@ -20,7 +20,7 @@ export async function getStaticPaths() {
 
 const { paper } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const paperImage = `${base}${paper.image.replace(/^\//, '')}`;
+const paperImage = paper.image ? `${base}${paper.image.replace(/^\//, '')}` : undefined;
 const paperUrl = typeof paper.paperUrl === 'string' ? paper.paperUrl.trim() : '';
 const hasPaperUrl = paper.paperStatus !== 'comingSoon' && /^https?:\/\/\S+$/i.test(paperUrl);
 const citations = import.meta.glob<string>('../../../public/bibtex/*.bib', {
@@ -154,12 +154,14 @@ const displayPublishedOnline = paper.publishedOnline
       )}
     </section>
 
-    <img
-      src={paperImage}
-      alt={`${paper.title} teaser`}
-      class="w-full rounded-md border border-slate-200 bg-white object-cover shadow-sm"
-      loading="eager"
-    />
+    {paperImage && (
+      <img
+        src={paperImage}
+        alt={`${paper.title} teaser`}
+        class="w-full rounded-md border border-slate-200 bg-white object-cover shadow-sm"
+        loading="eager"
+      />
+    )}
 
     <section class="space-y-3">
       <h2 class="text-xl font-semibold text-slate-950">Abstract</h2>

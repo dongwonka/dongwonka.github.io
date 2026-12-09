@@ -9,7 +9,7 @@ are not inferred from publication dates or Crossref record-creation timestamps.
 
 - The [publisher's article page](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-60699-3) lists the authors in order, marks Jie Jiang as corresponding author, and records acceptance on 2026-08-23 and online publication on 2026-08-26. The BibTeX entry follows the publisher's citation fields.
 - The [CCF recommended international journals list](https://www.ccf.org.cn/Academic_Evaluation/Cross_Compre_Emerging/) classifies Frontiers of Computer Science as CCF-B.
-- The [publisher's PDF endpoint](https://journal.hep.com.cn/fcs/EN/PDF/10.1007/s11704-026-60699-3) requires download permission. The PDF button opens the article access page. The teaser uses the C2R-CR wordmark from the local CV assets.
+- The [publisher's PDF endpoint](https://journal.hep.com.cn/fcs/EN/PDF/10.1007/s11704-026-60699-3) requires download permission. The PDF button opens the article access page.
 
 ## Rh-3DGS
 

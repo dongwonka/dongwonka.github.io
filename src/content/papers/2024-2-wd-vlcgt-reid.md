@@ -28,6 +28,7 @@ levelTags:
   - "SCI-Q1"
   - "Journal"
 image: "/images/papers/vlcgt-reid.jpg"
+wordmark: "/images/wordmarks/vlcgt-reid.png"
 paperUrl: "https://www.sciencedirect.com/science/article/pii/S0957417424013629"
 pdfUrl: "https://www.sciencedirect.com/science/article/pii/S0957417424013629"
 pdfAccess: "subscription"

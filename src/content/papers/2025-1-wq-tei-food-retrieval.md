@@ -28,6 +28,7 @@ levelTags:
   - "CCF-A"
   - "Journal"
 image: "/images/papers/tei-food-retrieval.png"
+wordmark: "/images/wordmarks/tei-food-retrieval.png"
 paperUrl: "https://ieeexplore.ieee.org/abstract/document/10891432"
 pdfUrl: "https://ieeexplore.ieee.org/document/10891432"
 pdfAccess: "subscription"

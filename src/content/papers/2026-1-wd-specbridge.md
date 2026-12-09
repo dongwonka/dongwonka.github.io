@@ -25,6 +25,7 @@ levelTags:
   - "CCF-B"
   - "International Conference"
 image: "/images/papers/specbridge.png"
+wordmark: "/images/wordmarks/specbridge.png"
 paperUrl: "https://www.ijcai.org/proceedings/2026/192"
 pdfUrl: "https://www.ijcai.org/proceedings/2026/0192.pdf"
 bibtexUrl: "/bibtex/specbridge.bib"

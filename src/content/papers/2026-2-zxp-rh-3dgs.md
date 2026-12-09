@@ -27,6 +27,7 @@ levelTags:
   - "CCF-A"
   - "International Conference"
 image: "/images/papers/rh-3dgs.png"
+wordmark: "/images/wordmarks/rh-3dgs.png"
 paperUrl: "https://proceedings.mlr.press/v306/zhao26s.html"
 pdfUrl: "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26s/zhao26s.pdf"
 bibtexUrl: "/bibtex/rh-3dgs.bib"

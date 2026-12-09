@@ -86,6 +86,9 @@
         "image": {
           "type": "string"
         },
+        "wordmark": {
+          "type": "string"
+        },
         "paperUrl": {
           "type": "string",
           "default": ""
@@ -132,7 +135,6 @@
         "acceptedDate",
         "fieldTags",
         "levelTags",
-        "image",
         "summary",
         "abstract"
       ],
