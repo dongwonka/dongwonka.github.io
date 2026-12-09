@@ -1,9 +1,15 @@
 # Publication metadata sources
 
-Last updated on 2026-11-11. Citation files are maintained in `public/bibtex/` and
+Last updated on 2026-12-09. Citation files are maintained in `public/bibtex/` and
 rendered inline at the bottom of each paper page with a copy button.
 The original author order and author emphasis are retained. Acceptance dates
 are not inferred from publication dates or Crossref record-creation timestamps.
+
+## C2R-CR
+
+- The [publisher's article page](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-60699-3) lists the authors in order, marks Jie Jiang as corresponding author, and records acceptance on 2026-08-23 and online publication on 2026-08-26. The BibTeX entry follows the publisher's citation fields.
+- The [CCF recommended international journals list](https://www.ccf.org.cn/Academic_Evaluation/Cross_Compre_Emerging/) classifies Frontiers of Computer Science as CCF-B.
+- The [publisher's PDF endpoint](https://journal.hep.com.cn/fcs/EN/PDF/10.1007/s11704-026-60699-3) requires download permission. The PDF button opens the article access page. The teaser uses the C2R-CR wordmark from the local CV assets.
 
 ## Rh-3DGS
 
